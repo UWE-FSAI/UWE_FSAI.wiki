@@ -11,9 +11,9 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 
 ---
 
-## 📦 GitLab Repository
+## 📦 [Team Members] ADS-DV Workspace
 
-🔗 [UWE-AI · GitLab](https://gitlab.com/uwe-ai)
+🔗 [ADS-WS](https://github.com/UWE-FSAI/ads-ws.git)
 
 ---
 
