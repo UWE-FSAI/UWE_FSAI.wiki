@@ -30,7 +30,7 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 
 ---
 
-(↓outdated)
+(↓in progress of updating)
 
 ## ⚙️ Installation Guides
 
