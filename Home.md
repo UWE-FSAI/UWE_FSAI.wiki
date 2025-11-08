@@ -2,6 +2,8 @@
 
 Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.  
 
+[Old Notion Wiki](https://uwe-ai.notion.site/40469a2c783d46c59baf0da596d63551?v=a19e912b5a234a3dbc3bf70c28179aeb&source=copy_link)
+
 --- 
 
 ## 🖥️ Weekly Slides
