@@ -19,7 +19,7 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 
 ---
 
-## 🧑‍💻 Departments
+## 🧑‍💻 Departments Pages
 
 - [Planning & Control](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Planning-&-Control)
 - [Simulation](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Simulation)
