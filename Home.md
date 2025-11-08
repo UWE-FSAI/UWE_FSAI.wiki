@@ -19,6 +19,19 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 
 ---
 
+## 🧑‍💻 Departments
+
+- [Planning & Control](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Planning-&-Control)
+- [Simulation](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Simulation)
+- [SLAM](https://github.com/UWE-FSAI/UWE_FSAI/wiki/SLAM)
+- [Business](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Business)
+- [Perception](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Perception)
+- [Vehicle Development](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Vehicle-Development)
+
+---
+
+(outdated)
+
 ## ⚙️ Installation Guides
 
 - [Setting up your own Linux OS (External SSD)]()
@@ -32,16 +45,6 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 - [Common Issues]()
 
 ---
-
-## 🧑‍💻 Developer Guides
-
-- [Planning & Control]()
-- [Simulation]()
-- [SLAM]()
-- [Business](https://github.com/UWE-FSAI/UWE_FSAI/wiki/Business)
-- [Perception]()
-- [Systems Integration]()
-- [Vehicle Development]()
 
 🧩 Utilities  
 - [How to Automatically Source `setup.bash` Files (Recommended)]()  
