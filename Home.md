@@ -3,8 +3,11 @@
 Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.  
 Here you’ll find quick access to repositories, setup guides, developer documentation, and Formula Student resources.
 
-## Weekly Slides
+--- 
 
+## 🎤🖥️📽️ Weekly Slides
+
+https://uweacuk-my.sharepoint.com/:f:/g/personal/matt2_nogodula_live_uwe_ac_uk/EpDbF9JFes1BtVIhnvxjNzIBBpkQixClOuZEwFFw0evedQ?e=Ie7mDz
 ---
 
 ## 📦 GitLab Repository
