@@ -1,4 +1,4 @@
-# UWE AI – Central Wiki
+# UWE AI | GitHub Wiki
 
 Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.  
 
