@@ -71,4 +71,4 @@ Welcome to the **UWE Formula Student AI (FSAI)** GitHub Wiki.
 
 ---
 
-_Last updated: 08/11/25
+_Last updated: 12/11/25
